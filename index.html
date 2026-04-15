@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn Chinese - Character Graph</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>字</text></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="toolbar">
+        <input id="search-input" type="text" placeholder="Search: 学, xué, học, study..." />
+        <div id="hsk-filters">
+          <button class="hsk-btn active" data-level="all">All</button>
+          <button class="hsk-btn" data-level="1">HSK 1</button>
+          <button class="hsk-btn" data-level="2">HSK 2</button>
+          <button class="hsk-btn" data-level="radical">Radicals</button>
+        </div>
+        <select id="radical-filter">
+          <option value="">All radicals</option>
+        </select>
+        <span id="progress-counter">0 / 0</span>
+        <button id="btn-reset-view" title="Reset view">Reset</button>
+      </div>
+      <div id="main-content">
+        <div id="graph-container"></div>
+        <div id="detail-panel" class="hidden">
+          <button id="panel-close" aria-label="Close">&times;</button>
+          <div id="panel-char" class="panel-character"></div>
+          <div id="panel-pinyin" class="panel-pinyin"></div>
+          <div id="panel-hanviet" class="panel-field"></div>
+          <div id="panel-meaning-en" class="panel-field"></div>
+          <div id="panel-meaning-vi" class="panel-field"></div>
+          <div id="panel-hsk" class="panel-badge"></div>
+          <button id="btn-learned">Mark as learned</button>
+          <div id="panel-components" class="panel-section"></div>
+          <div id="panel-related" class="panel-section"></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

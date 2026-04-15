@@ -1,7 +1,7 @@
 ---
 phase: 3
 title: "Graph Core"
-status: pending
+status: complete
 priority: P1
 effort: 3h
 depends_on: [phase-02]

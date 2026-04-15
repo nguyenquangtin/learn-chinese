@@ -1,7 +1,7 @@
 ---
 phase: 1
 title: "Project Setup"
-status: pending
+status: complete
 priority: P1
 effort: 1h
 ---

@@ -1,7 +1,7 @@
 ---
 phase: 4
 title: "Interaction & Detail Panel"
-status: pending
+status: complete
 priority: P2
 effort: 2h
 depends_on: [phase-03]

@@ -1,7 +1,7 @@
 ---
 phase: 6
 title: "Learning Features"
-status: pending
+status: complete
 priority: P3
 effort: 1h
 depends_on: [phase-03]

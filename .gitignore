@@ -3,3 +3,5 @@ dist/
 .omc/
 .env
 *.log
+scripts/sources/dictionary.txt
+.gstack/

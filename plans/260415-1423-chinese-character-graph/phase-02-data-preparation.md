@@ -1,7 +1,7 @@
 ---
 phase: 2
 title: "Data Preparation"
-status: pending
+status: complete
 priority: P1
 effort: 3h
 depends_on: [phase-01]

@@ -1,0 +1,402 @@
+[
+  {
+    "char": "人",
+    "pinyin": "rén",
+    "han_viet": "nhân",
+    "meaning_en": "person",
+    "stroke_count": 2,
+    "kangxi_number": 9
+  },
+  {
+    "char": "口",
+    "pinyin": "kǒu",
+    "han_viet": "khẩu",
+    "meaning_en": "mouth",
+    "stroke_count": 3,
+    "kangxi_number": 30
+  },
+  {
+    "char": "手",
+    "pinyin": "shǒu",
+    "han_viet": "thủ",
+    "meaning_en": "hand",
+    "stroke_count": 4,
+    "kangxi_number": 64
+  },
+  {
+    "char": "水",
+    "pinyin": "shuǐ",
+    "han_viet": "thủy",
+    "meaning_en": "water",
+    "stroke_count": 4,
+    "kangxi_number": 85
+  },
+  {
+    "char": "心",
+    "pinyin": "xīn",
+    "han_viet": "tâm",
+    "meaning_en": "heart",
+    "stroke_count": 4,
+    "kangxi_number": 61
+  },
+  {
+    "char": "木",
+    "pinyin": "mù",
+    "han_viet": "mộc",
+    "meaning_en": "tree",
+    "stroke_count": 4,
+    "kangxi_number": 75
+  },
+  {
+    "char": "日",
+    "pinyin": "rì",
+    "han_viet": "nhật",
+    "meaning_en": "sun",
+    "stroke_count": 4,
+    "kangxi_number": 72
+  },
+  {
+    "char": "月",
+    "pinyin": "yuè",
+    "han_viet": "nguyệt",
+    "meaning_en": "moon",
+    "stroke_count": 4,
+    "kangxi_number": 74
+  },
+  {
+    "char": "火",
+    "pinyin": "huǒ",
+    "han_viet": "hỏa",
+    "meaning_en": "fire",
+    "stroke_count": 4,
+    "kangxi_number": 86
+  },
+  {
+    "char": "土",
+    "pinyin": "tǔ",
+    "han_viet": "thổ",
+    "meaning_en": "earth",
+    "stroke_count": 3,
+    "kangxi_number": 32
+  },
+  {
+    "char": "金",
+    "pinyin": "jīn",
+    "han_viet": "kim",
+    "meaning_en": "metal",
+    "stroke_count": 8,
+    "kangxi_number": 167
+  },
+  {
+    "char": "女",
+    "pinyin": "nǚ",
+    "han_viet": "nữ",
+    "meaning_en": "woman",
+    "stroke_count": 3,
+    "kangxi_number": 38
+  },
+  {
+    "char": "子",
+    "pinyin": "zi",
+    "han_viet": "tử",
+    "meaning_en": "child",
+    "stroke_count": 3,
+    "kangxi_number": 39
+  },
+  {
+    "char": "大",
+    "pinyin": "dà",
+    "han_viet": "đại",
+    "meaning_en": "big",
+    "stroke_count": 3,
+    "kangxi_number": 37
+  },
+  {
+    "char": "小",
+    "pinyin": "xiǎo",
+    "han_viet": "tiểu",
+    "meaning_en": "small",
+    "stroke_count": 3,
+    "kangxi_number": 42
+  },
+  {
+    "char": "山",
+    "pinyin": "shān",
+    "han_viet": "sơn",
+    "meaning_en": "mountain",
+    "stroke_count": 3,
+    "kangxi_number": 46
+  },
+  {
+    "char": "田",
+    "pinyin": "tián",
+    "han_viet": "điền",
+    "meaning_en": "field",
+    "stroke_count": 5,
+    "kangxi_number": 102
+  },
+  {
+    "char": "石",
+    "pinyin": "shí",
+    "han_viet": "thạch",
+    "meaning_en": "stone",
+    "stroke_count": 5,
+    "kangxi_number": 112
+  },
+  {
+    "char": "目",
+    "pinyin": "mù",
+    "han_viet": "mục",
+    "meaning_en": "eye",
+    "stroke_count": 5,
+    "kangxi_number": 109
+  },
+  {
+    "char": "耳",
+    "pinyin": "ěr",
+    "han_viet": "nhĩ",
+    "meaning_en": "ear",
+    "stroke_count": 6,
+    "kangxi_number": 128
+  },
+  {
+    "char": "言",
+    "pinyin": "yán",
+    "han_viet": "ngôn",
+    "meaning_en": "speech",
+    "stroke_count": 7,
+    "kangxi_number": 149
+  },
+  {
+    "char": "足",
+    "pinyin": "zú",
+    "han_viet": "túc",
+    "meaning_en": "foot",
+    "stroke_count": 7,
+    "kangxi_number": 157
+  },
+  {
+    "char": "食",
+    "pinyin": "shí",
+    "han_viet": "thực",
+    "meaning_en": "eat",
+    "stroke_count": 9,
+    "kangxi_number": 184
+  },
+  {
+    "char": "刀",
+    "pinyin": "dāo",
+    "han_viet": "đao",
+    "meaning_en": "knife",
+    "stroke_count": 2,
+    "kangxi_number": 18
+  },
+  {
+    "char": "力",
+    "pinyin": "lì",
+    "han_viet": "lực",
+    "meaning_en": "power",
+    "stroke_count": 2,
+    "kangxi_number": 19
+  },
+  {
+    "char": "门",
+    "pinyin": "mén",
+    "han_viet": "môn",
+    "meaning_en": "gate",
+    "stroke_count": 8,
+    "kangxi_number": 169
+  },
+  {
+    "char": "车",
+    "pinyin": "chē",
+    "han_viet": "xa",
+    "meaning_en": "cart",
+    "stroke_count": 7,
+    "kangxi_number": 159
+  },
+  {
+    "char": "马",
+    "pinyin": "mǎ",
+    "han_viet": "mã",
+    "meaning_en": "horse",
+    "stroke_count": 10,
+    "kangxi_number": 187
+  },
+  {
+    "char": "王",
+    "pinyin": "wáng",
+    "han_viet": "vương",
+    "meaning_en": "king",
+    "stroke_count": 4,
+    "kangxi_number": 96
+  },
+  {
+    "char": "竹",
+    "pinyin": "zhú",
+    "han_viet": "trúc",
+    "meaning_en": "bamboo",
+    "stroke_count": 6,
+    "kangxi_number": 118
+  },
+  {
+    "char": "禾",
+    "pinyin": "hé",
+    "han_viet": "hòa",
+    "meaning_en": "grain",
+    "stroke_count": 5,
+    "kangxi_number": 115
+  },
+  {
+    "char": "米",
+    "pinyin": "mǐ",
+    "han_viet": "mễ",
+    "meaning_en": "rice",
+    "stroke_count": 6,
+    "kangxi_number": 119
+  },
+  {
+    "char": "衣",
+    "pinyin": "yī",
+    "han_viet": "y",
+    "meaning_en": "clothing",
+    "stroke_count": 6,
+    "kangxi_number": 145
+  },
+  {
+    "char": "贝",
+    "pinyin": "bèi",
+    "han_viet": "bối",
+    "meaning_en": "shell",
+    "stroke_count": 4,
+    "kangxi_number": 154
+  },
+  {
+    "char": "页",
+    "pinyin": "yè",
+    "han_viet": "hiệt",
+    "meaning_en": "page/leaf",
+    "stroke_count": 6,
+    "kangxi_number": 181
+  },
+  {
+    "char": "草",
+    "pinyin": "cǎo",
+    "han_viet": "thảo",
+    "meaning_en": "grass",
+    "stroke_count": 6,
+    "kangxi_number": 140
+  },
+  {
+    "char": "虫",
+    "pinyin": "chóng",
+    "han_viet": "trùng",
+    "meaning_en": "insect",
+    "stroke_count": 6,
+    "kangxi_number": 142
+  },
+  {
+    "char": "鱼",
+    "pinyin": "yú",
+    "han_viet": "ngư",
+    "meaning_en": "fish",
+    "stroke_count": 8,
+    "kangxi_number": 195
+  },
+  {
+    "char": "鸟",
+    "pinyin": "niǎo",
+    "han_viet": "điểu",
+    "meaning_en": "bird",
+    "stroke_count": 5,
+    "kangxi_number": 196
+  },
+  {
+    "char": "雨",
+    "pinyin": "yǔ",
+    "han_viet": "vũ",
+    "meaning_en": "rain",
+    "stroke_count": 8,
+    "kangxi_number": 173
+  },
+  {
+    "char": "风",
+    "pinyin": "fēng",
+    "han_viet": "phong",
+    "meaning_en": "wind",
+    "stroke_count": 4,
+    "kangxi_number": 182
+  },
+  {
+    "char": "一",
+    "pinyin": "yī",
+    "han_viet": "nhất",
+    "meaning_en": "one",
+    "stroke_count": 1,
+    "kangxi_number": 1
+  },
+  {
+    "char": "二",
+    "pinyin": "èr",
+    "han_viet": "nhị",
+    "meaning_en": "two",
+    "stroke_count": 2,
+    "kangxi_number": 7
+  },
+  {
+    "char": "十",
+    "pinyin": "shí",
+    "han_viet": "thập",
+    "meaning_en": "ten",
+    "stroke_count": 2,
+    "kangxi_number": 24
+  },
+  {
+    "char": "八",
+    "pinyin": "bā",
+    "han_viet": "bát",
+    "meaning_en": "eight",
+    "stroke_count": 2,
+    "kangxi_number": 12
+  },
+  {
+    "char": "白",
+    "pinyin": "bái",
+    "han_viet": "bạch",
+    "meaning_en": "white",
+    "stroke_count": 5,
+    "kangxi_number": 106
+  },
+  {
+    "char": "方",
+    "pinyin": "fāng",
+    "han_viet": "phương",
+    "meaning_en": "square",
+    "stroke_count": 4,
+    "kangxi_number": 70
+  },
+  {
+    "char": "文",
+    "pinyin": "wén",
+    "han_viet": "văn",
+    "meaning_en": "script",
+    "stroke_count": 4,
+    "kangxi_number": 67
+  },
+  {
+    "char": "行",
+    "pinyin": "xíng",
+    "han_viet": "hành",
+    "meaning_en": "go",
+    "stroke_count": 6,
+    "kangxi_number": 144
+  },
+  {
+    "char": "气",
+    "pinyin": "qì",
+    "han_viet": "khí",
+    "meaning_en": "air",
+    "stroke_count": 4,
+    "kangxi_number": 84
+  }
+]

@@ -1,12 +1,13 @@
 ---
 title: "Chinese Character Graph Learning Tool"
 description: "Interactive graph-based web app for learning Chinese characters with pinyin, Hán-Việt, and English meanings"
-status: pending
+status: complete
 priority: P1
 effort: 12h
 branch: main
 tags: [chinese, learning, graph, cytoscape, typescript, vite]
 created: 2026-04-15
+completed: 2026-04-15
 ---
 
 # Chinese Character Graph Learning Tool
@@ -31,12 +32,12 @@ Web app for a Vietnamese speaker learning Chinese. Interactive graph where nodes
 
 | # | Phase | Est. | Status |
 |---|-------|------|--------|
-| 1 | [Project Setup](phase-01-project-setup.md) | 1h | pending |
-| 2 | [Data Preparation](phase-02-data-preparation.md) | 3h | pending |
-| 3 | [Graph Core](phase-03-graph-core.md) | 3h | pending |
-| 4 | [Interaction & Detail Panel](phase-04-interaction-and-detail-panel.md) | 2h | pending |
-| 5 | [Search & Filter](phase-05-search-and-filter.md) | 2h | pending |
-| 6 | [Learning Features](phase-06-learning-features.md) | 1h | pending |
+| 1 | [Project Setup](phase-01-project-setup.md) | 1h | complete |
+| 2 | [Data Preparation](phase-02-data-preparation.md) | 3h | complete |
+| 3 | [Graph Core](phase-03-graph-core.md) | 3h | complete |
+| 4 | [Interaction & Detail Panel](phase-04-interaction-and-detail-panel.md) | 2h | complete |
+| 5 | [Search & Filter](phase-05-search-and-filter.md) | 2h | complete |
+| 6 | [Learning Features](phase-06-learning-features.md) | 1h | complete |
 
 ## Key Dependencies
 - Phase 2 depends on Phase 1 (need Node/TS tooling)
